@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator MVC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <div id="display">0</div>
+        <div class="buttons">
+            <!-- Rândul 1 -->
+            <button data-type="clear">C</button>
+            <button data-type="operator">/</button>
+            <button data-type="operator">*</button>
+            <button data-type="operator">-</button>
+            
+            <!-- Rândul 2 -->
+            <button data-type="digit">7</button>
+            <button data-type="digit">8</button>
+            <button data-type="digit">9</button>
+            <button data-type="operator">+</button>
+            
+            <!-- Rândul 3 -->
+            <button data-type="digit">4</button>
+            <button data-type="digit">5</button>
+            <button data-type="digit">6</button>
+            <button data-type="equals">=</button>
+            
+            <!-- Rândul 4 -->
+            <button data-type="digit">1</button>
+            <button data-type="digit">2</button>
+            <button data-type="digit">3</button>
+            <button data-type="digit">0</button>
+        </div>
+    </div>
+
+    <!-- ORDINEA ESTE CRITICĂ: Model -> View -> Controller -->
+    <script src="model.js"></script>
+    <script src="view.js"></script>
+    <script src="controller.js"></script>
+</body>
+</html>
